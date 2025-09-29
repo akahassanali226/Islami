@@ -5,7 +5,7 @@ abstract final class AssetManager {
   static const String radioLogo = "assets/icons/radio.svg";
   static const String timeLogo = "assets/icons/time.svg";
   static const String suraLogo = "assets/icons/sura.svg";
-  static const String sebhaHeaderLogo = "assets/icons/sebha_header.svg";
+  static const String sebhaHeaderLogo = "assets/icons/sebha_header.png";
   static const String sebhaBodyLogo = "assets/icons/sebha_body.svg";
   static const String onboardingWelcome =
       "assets/images/onboarding_welcome.png";
